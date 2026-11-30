@@ -97,7 +97,7 @@ class BuildTests(unittest.TestCase):
         _, summary, gets, _ = self.build("amd64", ["pig-0.4.1"])
         self.assertEqual(summary["platform"], "linux-x64")
         # PiG's Node sidecar runtime ([runtime] in its arm.toml) comes along.
-        self.assertEqual([u.rsplit("/", 1)[1] for u, _, _ in gets], ["pig-0.4.1-linux-amd64.tar.gz", "node-v24.19.0-linux-x64.tar.xz"])
+        self.assertEqual([u.rsplit("/", 1)[1] for u, _, _ in gets], ["pig-0.4.1-linux-amd64.tar.gz", "node-v24.22.2-linux-x64.tar.xz"])
 
     def test_a_go_source_arm_is_cross_built_from_its_pinned_commit_into_the_cache(self):
         from buffon.arms import manifest
