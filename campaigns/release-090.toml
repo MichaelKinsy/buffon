@@ -1,0 +1,40 @@
+# PiG 0.9.0 / Pi 1.7.0 release campaign (Class A dedicated Linux bare metal).
+[campaign]
+name = "release-090"
+reference = "pi-node"
+description = "PiG 0.9.0 vs Pi 1.7.0 and 10 peer coding agents: 12-round core + adaptive focus families (overhead, streaming, longsession), A/A"
+
+[calibrate]
+workloads = ["overhead/version", "overhead/print", "overhead/rpc"]
+rounds = 12
+
+[[family]]
+name = "core"
+workloads = ["overhead/version", "overhead/print", "overhead/print-tools", "overhead/rpc"]
+arms = ["pi-node", "pi-bun", "pibolt", "pig-tip", "omp", "omt", "rpi", "octet", "opencode-v2", "codex", "claude-code", "copilot"]
+rounds = 12
+
+[[family]]
+name = "focus-overhead"
+workloads = ["overhead/pty", "overhead/print-ext5", "overhead/rpc-ext5", "overhead/print-ext10", "overhead/rpc-ext10", "overhead/print-write"]
+arms = ["pi-node", "pi-bun", "pig-tip", "pibolt"]
+apis = ["openai-completions"]
+rounds = 12
+adaptive = true
+
+[[family]]
+name = "focus-streaming"
+workloads = ["streaming/tui-prose", "streaming/print-prose"]
+arms = ["pi-node", "pi-bun", "pig-tip", "pibolt"]
+apis = ["openai-completions"]
+rounds = 12
+adaptive = true
+params = { stream_n = 6000 }
+
+[[family]]
+name = "focus-longsession"
+workloads = ["longsession/resume-n", "longsession/resume-n-varied"]
+arms = ["pi-node", "pi-bun", "pig-tip", "pibolt"]
+apis = ["openai-completions"]
+rounds = 12
+adaptive = true

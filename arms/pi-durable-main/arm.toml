@@ -37,7 +37,7 @@ informational = true
 NODE_COMPILE_CACHE = "{install_dir}/node-compile-cache"
 
 [runtime]
-node = "24.19.0"
+node = "24.22.2"
 
 [modes]
 version = ["--version"]

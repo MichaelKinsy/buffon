@@ -32,7 +32,7 @@ class DerivedArms(unittest.TestCase):
         bun = manifest.load_arm("pig-ts-bun")
         self.assertEqual(bun.env["PIG_TS_RUNTIME"], "bun")
         self.assertEqual(bun.env["PIG_OFFLINE"], base.env["PIG_OFFLINE"])   # inherited next to the arm's own keys
-        self.assertEqual(manifest.load_arm("pig-go-packed").spec["runtime"], {"node": "24.19.0", "go": "1.27.2"})
+        self.assertEqual(manifest.load_arm("pig-go-packed").spec["runtime"], {"node": "24.22.2", "go": "1.27.4"})
 
     def test_every_realization_loads_ten_extensions_and_the_ten_are_the_same_in_every_go_set(self):
         for name in MATRIX:

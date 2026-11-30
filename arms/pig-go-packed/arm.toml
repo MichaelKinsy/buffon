@@ -11,7 +11,7 @@ PIG_HOME = "{shared_dir}/pig-home"
 PIG_SDK_GO_ROOT = "{source_dir}/extensions/sdk"
 
 [runtime]                          # the pinned Go toolchain on PATH: PiG's generated-cell cache key includes the toolchain it resolves, so a warm cache only hits when the sample sees the same Go
-go = "1.27.2"
+go = "1.27.4"
 
 [extensions]
 default = false
