@@ -33,7 +33,7 @@ checksums = "https://github.com/MichaelKinsy/PiG/releases/download/v0.4.1/SHA256
 exe = "pig-0.4.1-darwin-amd64/pig"
 
 [runtime]                          # the Node sidecar for TypeScript extensions (pi_extensions = "sidecar") needs Node 22.13 or later on PATH
-node = "24.19.0"
+node = "24.22.2"
 
 [endpoint]
 apis = ["openai-completions", "anthropic-messages", "openai-responses"]

@@ -168,6 +168,8 @@ class Workspace:
         env = dict(os.environ)
         dirs = [self.runtime(n) for n in runtime_names]
         env["PATH"] = os.pathsep.join(dirs + [env.get("PATH", "")])
+        if "go" in runtime_names:
+            env.pop("GOROOT", None)
         return env
 
     # -- arms ---------------------------------------------------------------------------------------------------------------------------------

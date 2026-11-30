@@ -5,32 +5,32 @@ relation = "pi-fork"
 licence = "MIT"
 licence_url = "https://github.com/can1357/oh-my-pi/blob/main/LICENSE"
 restrictions = ""
-version = "18.8.8"
+version = "19.3.0"
 caveat = "omp refreshes its model catalog from about six public hosts on every start and has no offline switch. Buffon sends those connections to a closed local port (proxy variables), so the refresh fails on every start: omp's startup numbers here are its failure path, not what a connected user sees. Nothing leaves the machine."
 notes = "Pi-derived runtime with its own configuration (models.yml, config.yml). A one-time seed (see [seed]) gives each sample the warm state a real user has; whether a seeded start still connects out is checked by the egress audit on every sample."
 
 [artifact.linux-x64]
-url = "https://github.com/can1357/oh-my-pi/releases/download/v18.8.8/omp-linux-x64"
-sha256 = "8d804761b7ed1a6910a6283f7c4df658c8e3ebc320886472c90d626abfa2d988"
-checksums = "https://github.com/can1357/oh-my-pi/releases/download/v18.8.8/SHA256SUMS.txt"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/omp-linux-x64"
+sha256 = "426c08121237d300912ae86359bc3d5c56feb52e0b8b2159d7ec782468faed96"
+checksums = "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/SHA256SUMS.txt"
 exe = "omp"
 
 [artifact.linux-arm64]
-url = "https://github.com/can1357/oh-my-pi/releases/download/v18.8.8/omp-linux-arm64"
-sha256 = "9cc9060abd444cfaaf5174bafb12c6c17484c93549bc7792e8933a34692bc221"
-checksums = "https://github.com/can1357/oh-my-pi/releases/download/v18.8.8/SHA256SUMS.txt"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/omp-linux-arm64"
+sha256 = "4cd48a025a55673ea93d9d041697eed52d8805822a856b50b8e7d0261ed8a7a5"
+checksums = "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/SHA256SUMS.txt"
 exe = "omp"
 
 [artifact.darwin-arm64]
-url = "https://github.com/can1357/oh-my-pi/releases/download/v18.8.8/omp-darwin-arm64"
-sha256 = "19182e8a79eddea11a5e3f93a5d2d250b3e4951bab916409ab0288c4b550c310"
-checksums = "https://github.com/can1357/oh-my-pi/releases/download/v18.8.8/SHA256SUMS.txt"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/omp-darwin-arm64"
+sha256 = "4272ebfb50198999c5dce3789f431d680d7be53ca782abe3d08da8e186366d83"
+checksums = "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/SHA256SUMS.txt"
 exe = "omp"
 
 [artifact.darwin-x64]
-url = "https://github.com/can1357/oh-my-pi/releases/download/v18.8.8/omp-darwin-x64"
-sha256 = "71da87f889fadcf48c9be8c4333d6a0871c5f91af6f94b759c8dc4d158fe407c"
-checksums = "https://github.com/can1357/oh-my-pi/releases/download/v18.8.8/SHA256SUMS.txt"
+url = "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/omp-darwin-x64"
+sha256 = "5ff95f2bda3798c1c2e341f2b201ca9d5a87a9a7b4085adfdad1c9a3b959301d"
+checksums = "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/SHA256SUMS.txt"
 exe = "omp"
 
 [endpoint]

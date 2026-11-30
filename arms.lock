@@ -2,12 +2,12 @@
   "arms": {
     "claude-code": {
       "files": {
-        "package-lock.json": "8024fbbdc141e946abcfb87d71d873f3ac021cbee3b8080df5cdbe7a16622712",
+        "package-lock.json": "dbbeb1985f9df0e558f1be51db375df98e608e82ff41223d559c852fb8d576ad",
         "writer.py": "112d0f9d4e383b0adccd13265d39631745515af6333b53ddd8cebfaf756d10b0"
       },
       "held": null,
       "licence": "proprietary (Anthropic legal agreements)",
-      "manifest_sha256": "7af7a5bd60f05a16c83f35d7a403f88723334bdaf99b4d8b2a431dc7fafea28a",
+      "manifest_sha256": "63855bb8bad269563b6e9ee9b4794cbec26b65326cd65326947fd8a971b6a01d",
       "spec": {
         "cannot_run": {
           "pty": "not measured: the interactive UI shows its own start-up screens (trust prompt, theme, login) that the PTY workload's first-input probe does not echo through, so first-input latency is not comparable",
@@ -56,16 +56,16 @@
             "darwin-arm64": "node_modules/@anthropic-ai/claude-code-darwin-arm64/claude",
             "linux-x64": "node_modules/@anthropic-ai/claude-code-linux-x64/claude"
           },
-          "integrity": "sha512-OX/k/rpcthMqnFKOWcpNcbiLsMKtAjLOpQNJHlYiDCFUznWCIwdRTyl/p9SdHVrsrzZuPMCNqZjnpakIni6upw==",
+          "integrity": "sha512-tvSh6bLvEbd97APD31AnojOrRC3AmcRj5R8sF8QIQitu3x2ucOb1kKmTkGDw41kjva+CGJfpkt+wYouk6yv56Q==",
           "native_bin": {
             "darwin-arm64": "c9b5341637becbd423ddffc5b254afb645682a3868cb708bbc6cc0e7bb419937",
-            "linux-x64": "24972e3bc859fab2b46ed4c1e51f7d6130f06d3bd550811a114640de3370d0de"
+            "linux-x64": "a2df1f41bb00250992926420d0063f89b127cb81abdd284dbefb80c50ff1d026"
           },
           "package": "@anthropic-ai/claude-code",
           "package_lock": "package-lock.json",
-          "package_lock_sha256": "8024fbbdc141e946abcfb87d71d873f3ac021cbee3b8080df5cdbe7a16622712",
+          "package_lock_sha256": "dbbeb1985f9df0e558f1be51db375df98e608e82ff41223d559c852fb8d576ad",
           "runtime": "node",
-          "version": "2.1.296"
+          "version": "2.1.332"
         },
         "operator_terms": "Claude Code is installed from the vendor's npm package at run time and is used under Anthropic's Commercial Terms of Service (they forbid using the service to build a competing product, and require the binary to run unmodified); run it only if you and your employer accept those terms: https://code.claude.com/docs/en/legal-and-compliance",
         "relation": "reference",
@@ -79,19 +79,19 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "2.1.296"
+        "version": "2.1.332"
       },
-      "version": "2.1.296"
+      "version": "2.1.332"
     },
     "codex": {
       "files": {
         "base-instructions.md": "3b08633fa672906666659d764864dfda1d7af5b5111ea5817c8f46e5de4e1a8d",
-        "package-lock.json": "a17117b06362c74b63de80e9c4cb525cf8556b5ead9d0d0e250473061365902d",
+        "package-lock.json": "1ef67fe04f5ff2cfb025b049a3f9b9376cd088b3184e51499b9b56b399c50689",
         "writer.py": "d32b673a9ae99140320aa08913edeff87add2d901d0539d65804e5e08ace422b"
       },
       "held": null,
       "licence": "Apache-2.0",
-      "manifest_sha256": "72b2eabc3828da3ed2055c7fab4d1d3c9dfb76258d7fdedd5f2a98776fb91d1d",
+      "manifest_sha256": "beddbfeb40ab1506b7363c9de39f94c9b2f9c68a2dcefa3d6bd5b998bde0f0a2",
       "spec": {
         "cannot_run": {
           "pty": "tried at 0.162.1: no egress, but its TUI does not echo the PTY workload's first-input probe within 20 s (it shows its own startup screens), so first-input latency is not comparable; not measured in v0",
@@ -144,15 +144,15 @@
         "notes": "Unrelated to Pi; a reference point. Needs the OpenAI Responses endpoint. The large-write workload runs it through its `apply_patch` tool (the `print_write` mode loads a model catalog that enables it for the mock model). Its TUI contacts a GitHub content address even with remote catalogs off, so no PTY workload runs on it.",
         "npm": {
           "bin": "node_modules/.bin/codex",
-          "integrity": "sha512-NWZdi/kxyjv/8EUGFupziGU38YyleugZRM4JXgY5XFH7FUmaFA33NZS2Bmq0HPazf7S3jJQQWsZ/jAK9jsrV3Q==",
+          "integrity": "sha512-yHf/6wbw4Zvha2M2ylDhDrU9FgfKLYgV6xSzSjlz3gxQNsiVLkXo+fPGwBqvP0A5geLtZs9wAbq+1v7+ZVWJ0g==",
           "native_bin": {
-            "linux-x64": "61b0194f3bb6534439c8d26a3ed57d0805f84b884588b761795323eeb92fcf70"
+            "linux-x64": "0e0c66f50074965a40cbd12f625b0a35963baf41bbd8c201a93e32fddbe2e073"
           },
           "package": "@openai/codex",
           "package_lock": "package-lock.json",
-          "package_lock_sha256": "a17117b06362c74b63de80e9c4cb525cf8556b5ead9d0d0e250473061365902d",
+          "package_lock_sha256": "1ef67fe04f5ff2cfb025b049a3f9b9376cd088b3184e51499b9b56b399c50689",
           "runtime": "node",
-          "version": "0.162.1"
+          "version": "0.172.0"
         },
         "relation": "reference",
         "restrictions": "",
@@ -165,18 +165,18 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "0.162.1"
+        "version": "0.172.0"
       },
-      "version": "0.162.1"
+      "version": "0.172.0"
     },
     "copilot": {
       "files": {
-        "package-lock.json": "719cc494d4518865e011f319d354b1dcd52250fe4b45124f2b0f781e0620b9f8",
+        "package-lock.json": "aa1b6f83dab9e2c9a46c726a36ac6e131911a708f55cdae85fe9b3a0b88ebf41",
         "writer.py": "62149a13628629ced4f939bc0dfabc7e0fe779c37932a2618e932350f1c19040"
       },
       "held": null,
       "licence": "GitHub Copilot CLI License",
-      "manifest_sha256": "fed4d99a3a7bb66c5a015567c61bb343f86acb6e19e88b3a83696eee9be9bb78",
+      "manifest_sha256": "54a58b368ce88f68d99daf5f708354ac18d92136bdc3756d273ec36616a2351d",
       "spec": {
         "cannot_run": {
           "pty": "not measured: the interactive UI shows its own start-up screens that the PTY workload's first-input probe does not echo through, so first-input latency is not comparable",
@@ -224,16 +224,16 @@
             "darwin-arm64": "node_modules/@github/copilot-darwin-arm64/copilot",
             "linux-x64": "node_modules/@github/copilot-linux-x64/copilot"
           },
-          "integrity": "sha512-TAYlgMwjTnHi04ZGRc6Z+41piGeUC6xuA8z7gWVc5qOTqJLi/B3vCVg9ttkwvxnahbTWjX8x0DORwrJMXOQxGg==",
+          "integrity": "sha512-MinXoLfGW1fmLNGNWo6AgVxqmMT/FTGYrKnNBlhjOwGLh8fjYfcIGMevr5tRR35C/LQwl3BXC5uz9ib3PidAog==",
           "native_bin": {
             "darwin-arm64": "35d33e040e8aa0554a02385f02648396ba3b853f026ed1db17d30d051a764e4b",
-            "linux-x64": "9cf62455c0fef57658c976b737f57ddc4b87c2f513a17864846f2d0e16a18a99"
+            "linux-x64": "4f93eefa76204698601ed4d695cd2c679dc9b52f2c14baa0938cc8f1b4ffa280"
           },
           "package": "@github/copilot",
           "package_lock": "package-lock.json",
-          "package_lock_sha256": "719cc494d4518865e011f319d354b1dcd52250fe4b45124f2b0f781e0620b9f8",
+          "package_lock_sha256": "aa1b6f83dab9e2c9a46c726a36ac6e131911a708f55cdae85fe9b3a0b88ebf41",
           "runtime": "node",
-          "version": "1.0.95"
+          "version": "1.0.117"
         },
         "operator_terms": "GitHub Copilot CLI is installed from the vendor's npm package at run time and is used under the GitHub Copilot CLI License (no modification or redistribution) and GitHub's terms for Copilot, whose Competitive Benchmarking clause requires anyone offering a competing product to waive their own benchmark restrictions; run it only if you and your employer accept those terms: https://github.com/github/copilot-cli/blob/main/LICENSE.md",
         "relation": "reference",
@@ -247,9 +247,9 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "1.0.95"
+        "version": "1.0.117"
       },
-      "version": "1.0.95"
+      "version": "1.0.117"
     },
     "guanshan-pi-go": {
       "files": {
@@ -538,26 +538,26 @@
       },
       "held": null,
       "licence": "MIT",
-      "manifest_sha256": "a5f57ec6b6af729ca12c9f0e5de5647edd101dcdc5786c1fccc8cf4ac206f699",
+      "manifest_sha256": "1176d2651a816358b0853515625be427a4393c7b9151eaaf3b892376e2b5d71c",
       "spec": {
         "artifact": {
           "darwin-arm64": {
-            "checksums": "https://github.com/skaft-software/octet/releases/download/v0.9.4/OCTET_SHA256SUMS",
-            "exe": "octet-0.9.4-aarch64-apple-darwin/octet",
-            "sha256": "c302fb238adfc94286dd8115b86b98f19f48e33536c4a156f6a207c82806a1c5",
-            "url": "https://github.com/skaft-software/octet/releases/download/v0.9.4/octet-0.9.4-aarch64-apple-darwin.tar.gz"
+            "checksums": "https://github.com/skaft-software/octet/releases/download/v0.10.7/OCTET_SHA256SUMS",
+            "exe": "octet-0.10.7-aarch64-apple-darwin/octet",
+            "sha256": "f88b62704ea4c95eea666f7bb2355961e210cb9073ed1b5b1ac55ca925c534f3",
+            "url": "https://github.com/skaft-software/octet/releases/download/v0.10.7/octet-0.10.7-aarch64-apple-darwin.tar.gz"
           },
           "darwin-x64": {
-            "checksums": "https://github.com/skaft-software/octet/releases/download/v0.9.4/OCTET_SHA256SUMS",
-            "exe": "octet-0.9.4-x86_64-apple-darwin/octet",
-            "sha256": "3fc90d92bac94d5668550c5670ee2b34496f36ee357f78ed7f1e04f3f06c7575",
-            "url": "https://github.com/skaft-software/octet/releases/download/v0.9.4/octet-0.9.4-x86_64-apple-darwin.tar.gz"
+            "checksums": "https://github.com/skaft-software/octet/releases/download/v0.10.7/OCTET_SHA256SUMS",
+            "exe": "octet-0.10.7-x86_64-apple-darwin/octet",
+            "sha256": "5daf971b8f61b9ea5be3f5a561eb909b310c2022e01645436d58a4d79461ba05",
+            "url": "https://github.com/skaft-software/octet/releases/download/v0.10.7/octet-0.10.7-x86_64-apple-darwin.tar.gz"
           },
           "linux-x64": {
-            "checksums": "https://github.com/skaft-software/octet/releases/download/v0.9.4/OCTET_SHA256SUMS",
-            "exe": "octet-0.9.4-x86_64-unknown-linux-gnu/octet",
-            "sha256": "966e75a5551f46627080a4619383dbb402b5a72280a88e658bf2ce36e1059048",
-            "url": "https://github.com/skaft-software/octet/releases/download/v0.9.4/octet-0.9.4-x86_64-unknown-linux-gnu.tar.gz"
+            "checksums": "https://github.com/skaft-software/octet/releases/download/v0.10.7/OCTET_SHA256SUMS",
+            "exe": "octet-0.10.7-x86_64-unknown-linux-gnu/octet",
+            "sha256": "3673692299aa4bc46c6aa816a8ac1643e5d268764c1d46a11d1f04e723faea1c",
+            "url": "https://github.com/skaft-software/octet/releases/download/v0.10.7/octet-0.10.7-x86_64-unknown-linux-gnu.tar.gz"
           }
         },
         "cannot_run": {
@@ -583,7 +583,7 @@
         "homepage": "https://github.com/skaft-software/octet",
         "label": "Octet",
         "licence": "MIT",
-        "licence_url": "https://github.com/skaft-software/octet/blob/v0.9.4/LICENSE",
+        "licence_url": "https://github.com/skaft-software/octet/blob/v0.10.7/LICENSE",
         "modes": {
           "print": [
             "--no-session",
@@ -621,9 +621,9 @@
             "$HOME/.octet"
           ]
         },
-        "version": "0.9.4"
+        "version": "0.10.7"
       },
-      "version": "0.9.4"
+      "version": "0.10.7"
     },
     "omp": {
       "files": {
@@ -631,32 +631,32 @@
       },
       "held": null,
       "licence": "MIT",
-      "manifest_sha256": "1e70b7f03525590fee0dd00c174913913cdeb2c6d667767ae94b28af9c588c16",
+      "manifest_sha256": "aa49eb80d2aa0de11b71149b8d280fb4d1f51fbea8baffd7d60a5033d9f29cc6",
       "spec": {
         "artifact": {
           "darwin-arm64": {
-            "checksums": "https://github.com/can1357/oh-my-pi/releases/download/v18.8.8/SHA256SUMS.txt",
+            "checksums": "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/SHA256SUMS.txt",
             "exe": "omp",
-            "sha256": "19182e8a79eddea11a5e3f93a5d2d250b3e4951bab916409ab0288c4b550c310",
-            "url": "https://github.com/can1357/oh-my-pi/releases/download/v18.8.8/omp-darwin-arm64"
+            "sha256": "4272ebfb50198999c5dce3789f431d680d7be53ca782abe3d08da8e186366d83",
+            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/omp-darwin-arm64"
           },
           "darwin-x64": {
-            "checksums": "https://github.com/can1357/oh-my-pi/releases/download/v18.8.8/SHA256SUMS.txt",
+            "checksums": "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/SHA256SUMS.txt",
             "exe": "omp",
-            "sha256": "71da87f889fadcf48c9be8c4333d6a0871c5f91af6f94b759c8dc4d158fe407c",
-            "url": "https://github.com/can1357/oh-my-pi/releases/download/v18.8.8/omp-darwin-x64"
+            "sha256": "5ff95f2bda3798c1c2e341f2b201ca9d5a87a9a7b4085adfdad1c9a3b959301d",
+            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/omp-darwin-x64"
           },
           "linux-arm64": {
-            "checksums": "https://github.com/can1357/oh-my-pi/releases/download/v18.8.8/SHA256SUMS.txt",
+            "checksums": "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/SHA256SUMS.txt",
             "exe": "omp",
-            "sha256": "9cc9060abd444cfaaf5174bafb12c6c17484c93549bc7792e8933a34692bc221",
-            "url": "https://github.com/can1357/oh-my-pi/releases/download/v18.8.8/omp-linux-arm64"
+            "sha256": "4cd48a025a55673ea93d9d041697eed52d8805822a856b50b8e7d0261ed8a7a5",
+            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/omp-linux-arm64"
           },
           "linux-x64": {
-            "checksums": "https://github.com/can1357/oh-my-pi/releases/download/v18.8.8/SHA256SUMS.txt",
+            "checksums": "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/SHA256SUMS.txt",
             "exe": "omp",
-            "sha256": "8d804761b7ed1a6910a6283f7c4df658c8e3ebc320886472c90d626abfa2d988",
-            "url": "https://github.com/can1357/oh-my-pi/releases/download/v18.8.8/omp-linux-x64"
+            "sha256": "426c08121237d300912ae86359bc3d5c56feb52e0b8b2159d7ec782468faed96",
+            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.3.0/omp-linux-x64"
           }
         },
         "cannot_run": {},
@@ -742,9 +742,131 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "18.8.8"
+        "version": "19.3.0"
       },
-      "version": "18.8.8"
+      "version": "19.3.0"
+    },
+    "omt": {
+      "files": {
+        "writer.py": "24462a9f4e67af882626e5399395a31a36bff60fe8d6299d27e8d51be2e7671a"
+      },
+      "held": null,
+      "licence": "MIT",
+      "manifest_sha256": "bf01d68cef7dfc69db762b5d458bb10e6e5eff735a6abf2e93a554f51db5b21c",
+      "spec": {
+        "artifact": {
+          "linux-x64": {
+            "checksums": "https://github.com/kanashimi1/oh-my-tau/releases/download/v0.12.0/SHA256SUMS.txt",
+            "exe": "omt",
+            "sha256": "1d0312ff578df0457490b0cbb79a4404c4388cc41a2340b062313881d2a3b245",
+            "url": "https://github.com/kanashimi1/oh-my-tau/releases/download/v0.12.0/omt-linux-x64"
+          }
+        },
+        "cannot_run": {},
+        "capabilities": {
+          "exact_requests": true,
+          "pi_extensions": "partial",
+          "pi_session_format": false
+        },
+        "endpoint": {
+          "apis": [
+            "openai-completions",
+            "anthropic-messages"
+          ],
+          "writer": "writer.py"
+        },
+        "env": {
+          "ALL_PROXY": "http://127.0.0.1:9",
+          "HTTPS_PROXY": "http://127.0.0.1:9",
+          "HTTP_PROXY": "http://127.0.0.1:9",
+          "OMP_AGENT_DIR": "{agent_dir}",
+          "PI_CODING_AGENT_DIR": "{agent_dir}"
+        },
+        "homepage": "https://github.com/kanashimi1/oh-my-tau",
+        "label": "omt (oh my tau, Rust port of oh-my-pi)",
+        "licence": "MIT",
+        "licence_url": "https://github.com/kanashimi1/oh-my-tau/blob/main/LICENSE",
+        "modes": {
+          "print": [
+            "--provider",
+            "bench",
+            "--model",
+            "{model}",
+            "--no-session",
+            "-p",
+            "{prompt}"
+          ],
+          "print_session": [
+            "--no-title",
+            "--provider",
+            "bench",
+            "--model",
+            "{model}",
+            "--session",
+            "{session}",
+            "-p",
+            "{prompt}"
+          ],
+          "pty": [
+            "--no-title",
+            "--provider",
+            "bench",
+            "--model",
+            "{model}",
+            "--no-session"
+          ],
+          "rpc": [
+            "--no-title",
+            "--mode",
+            "rpc",
+            "--provider",
+            "bench",
+            "--model",
+            "{model}",
+            "--no-session"
+          ],
+          "rpc_resume": [
+            "--no-title",
+            "--mode",
+            "rpc",
+            "--provider",
+            "bench",
+            "--model",
+            "{model}",
+            "--session",
+            "{session}"
+          ],
+          "rpc_session": [
+            "--no-title",
+            "--mode",
+            "rpc",
+            "--provider",
+            "bench",
+            "--model",
+            "{model}",
+            "--session-dir",
+            "{session_dir}"
+          ],
+          "version": [
+            "--version"
+          ]
+        },
+        "name": "omt",
+        "notes": "Rust port of omp (oh-my-pi), itself a fork of Pi. A single executable, no separate runtime. It reads omp's models.yml and config.yml (PI_CODING_AGENT_DIR / OMP_AGENT_DIR), so it shares the omp writer. It does not claim Pi's session format (pi_session_format = false), so the Pi session-format workloads are skipped. Session, RPC and PTY modes pass --no-title: like omp, omt otherwise asks the model for a session title in a side request, which Pi never sends and the scripted mock would answer with the next scripted step. The release asset is a raw executable built from the tagged source with debug info stripped (objcopy --strip-debug); the checksum is in the release's SHA256SUMS.txt.",
+        "relation": "pi-port",
+        "restrictions": "",
+        "state": {
+          "dirs": [
+            "$HOME/.agent",
+            "$XDG_CONFIG_HOME",
+            "$XDG_DATA_HOME",
+            "$XDG_CACHE_HOME",
+            "$XDG_STATE_HOME"
+          ]
+        },
+        "version": "0.12.0"
+      },
+      "version": "0.12.0"
     },
     "opencode": {
       "files": {
@@ -826,13 +948,13 @@
     },
     "opencode-v2": {
       "files": {
-        "package-lock.json": "afe4ef2f6eb18cd9e783a08b35e86e28a4a3fbd19ee931cf23375ad53b6a4843",
-        "prepare.py": "51facb4272b3a0280587bb719b7e6ceecd9cc0b29cc2df95f145652ef3a06a98",
+        "package-lock.json": "5cc21edbaa91cc1ef5da6434255c75e5b551ddf963077364e552fca32cf6feaf",
+        "prepare.py": "0c5ecffacb7088852e22dbf6853b0357d2ad51292fdc484318ffe25925b84732",
         "writer.py": "da814c60643a63f65e48839ba0e4efc4ae50dd1122466616105bb053f22be73e"
       },
       "held": null,
       "licence": "MIT",
-      "manifest_sha256": "9d1a1af05b40bf19f6b7035e723b3aea173284161d189d1a6cd9a3fc5ba939cd",
+      "manifest_sha256": "8c4445619a59c74a374e5139aa624ef263da23fccf60fe36fbc4d4537c9b29bf",
       "spec": {
         "cannot_run": {
           "print_session": "not wired: a session is a row in OpenCode's own SQLite database under XDG_DATA_HOME, addressed by an `ses_...` id it generates (`run --session <id>` continues one), so Buffon's `--session <file>` path template has no equivalent and the kill-and-resume workloads cannot use it",
@@ -876,12 +998,12 @@
         "notes": "Unrelated to Pi; a reference point. The 2.x line (npm `@opencode/cli`, its `latest` tag since 2.0.0 of 2026-09-11; the command is still `opencode`, also installed as `opencode2`): it has a new plugin API, server API and terminal config, and still loads supported V1 server config (docs: migrate-v1). `run --standalone` starts a private server inside the measured process tree; without it the CLI would start or reuse one shared background service outside it. It sends a title-generation request without tools before the scripted turn, so its request counts are not exact.",
         "npm": {
           "bin": "node_modules/.bin/opencode",
-          "integrity": "sha512-1ZmbylUtiRvtN8YMLxBEN4u0tqhfKI0AQBPvgdCLYLbB8BS80e6cFnOhzHH6L663o4RVL5bMa/VleLh1hNX+NA==",
+          "integrity": "sha512-W3QV1pej7QGMHGO39GtX43gu1SQj/SkEL/ZSU8ErpqA4UFDZ+llA1Ah55LldHHDyeJvmi1rFlJ+XBFs0Byi0Yg==",
           "package": "@opencode/cli",
           "package_lock": "package-lock.json",
-          "package_lock_sha256": "afe4ef2f6eb18cd9e783a08b35e86e28a4a3fbd19ee931cf23375ad53b6a4843",
+          "package_lock_sha256": "5cc21edbaa91cc1ef5da6434255c75e5b551ddf963077364e552fca32cf6feaf",
           "runtime": "node",
-          "version": "2.0.29"
+          "version": "2.4.3"
         },
         "prepare": {
           "script": "prepare.py"
@@ -896,9 +1018,9 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "2.0.29"
+        "version": "2.4.3"
       },
-      "version": "2.0.29"
+      "version": "2.4.3"
     },
     "pi-agent-rust": {
       "files": {},
@@ -1064,32 +1186,32 @@
       },
       "held": null,
       "licence": "MIT",
-      "manifest_sha256": "c88c8ca00f64b4f9ea566de62b8a6d8826ef41f96a733e592e84bbc300c7ac6a",
+      "manifest_sha256": "26b901934d04594e014b1e384e80ab6dffb0e88e2250e6b56add1d6898dc2f8a",
       "spec": {
         "artifact": {
           "darwin-arm64": {
-            "checksums": "https://github.com/earendil-works/pi/releases/download/v1.3.0/SHA256SUMS",
+            "checksums": "https://github.com/earendil-works/pi/releases/download/v1.7.0/SHA256SUMS",
             "exe": "pi/pi",
-            "sha256": "1f9ae61cdeae04dd68caf1a1e8ab8ec9b292062f6ccb3252e0a9cbe93b5b16f1",
-            "url": "https://github.com/earendil-works/pi/releases/download/v1.3.0/pi-darwin-arm64.tar.gz"
+            "sha256": "ff95a9ae160a55bb0417b35031a86c3fa52b39216999fba540b53568f2efc6eb",
+            "url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-darwin-arm64.tar.gz"
           },
           "darwin-x64": {
-            "checksums": "https://github.com/earendil-works/pi/releases/download/v1.3.0/SHA256SUMS",
+            "checksums": "https://github.com/earendil-works/pi/releases/download/v1.7.0/SHA256SUMS",
             "exe": "pi/pi",
-            "sha256": "9ff562e2e439f50971b1f6bd9b62b30946600d9e9baa4ea19635cf630a553066",
-            "url": "https://github.com/earendil-works/pi/releases/download/v1.3.0/pi-darwin-x64.tar.gz"
+            "sha256": "427d03ed20d14ddeddbe610f56cc7a493f5880f5800e0ecae174284a0a9c4691",
+            "url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-darwin-x64.tar.gz"
           },
           "linux-arm64": {
-            "checksums": "https://github.com/earendil-works/pi/releases/download/v1.3.0/SHA256SUMS",
+            "checksums": "https://github.com/earendil-works/pi/releases/download/v1.7.0/SHA256SUMS",
             "exe": "pi/pi",
-            "sha256": "7fd2ea14fca390ebf9f47438baaef07c4b3d13db7cc8e459831118391b7ea65b",
-            "url": "https://github.com/earendil-works/pi/releases/download/v1.3.0/pi-linux-arm64.tar.gz"
+            "sha256": "cd209cfc90fb94fb4b00ccd785a8d64a4a154f924e52f88febeb6cf36d5c9a24",
+            "url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-linux-arm64.tar.gz"
           },
           "linux-x64": {
-            "checksums": "https://github.com/earendil-works/pi/releases/download/v1.3.0/SHA256SUMS",
+            "checksums": "https://github.com/earendil-works/pi/releases/download/v1.7.0/SHA256SUMS",
             "exe": "pi/pi",
-            "sha256": "24f5be328b66d4da36876296989501974f43ab8434fbb57c35c523a3ea505ded",
-            "url": "https://github.com/earendil-works/pi/releases/download/v1.3.0/pi-linux-x64.tar.gz"
+            "sha256": "42f7ed67e83f727fe51dd2746d50dc45c7d1784159a9518296a282402ac68f4a",
+            "url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-linux-x64.tar.gz"
           }
         },
         "capabilities": {
@@ -1114,7 +1236,7 @@
         "homepage": "https://github.com/earendil-works/pi",
         "label": "Pi on Bun",
         "licence": "MIT",
-        "licence_url": "https://github.com/earendil-works/pi/blob/v1.3.0/LICENSE",
+        "licence_url": "https://github.com/earendil-works/pi/blob/v1.7.0/LICENSE",
         "modes": {
           "print": [
             "--provider",
@@ -1197,9 +1319,9 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "1.3.0"
+        "version": "1.7.0"
       },
-      "version": "1.3.0"
+      "version": "1.7.0"
     },
     "pi-durable": {
       "files": {
@@ -1212,7 +1334,7 @@
       },
       "held": null,
       "licence": "MIT",
-      "manifest_sha256": "d2e2a5f5014b3c54f7620cfc5e192ce0ec8f684694ba62c8aa42e53cb7eea3b7",
+      "manifest_sha256": "194f32af2b8ab45da6b71032995c61f7bd3b010fdf1a3a88edab40347b44c803",
       "spec": {
         "adapter": {
           "build": [
@@ -1271,7 +1393,7 @@
         "relation": "pi-reference",
         "restrictions": "",
         "runtime": {
-          "node": "24.19.0"
+          "node": "24.22.2"
         },
         "version": "1.3.0",
         "version_check": {
@@ -1289,7 +1411,7 @@
       },
       "held": null,
       "licence": "MIT",
-      "manifest_sha256": "0a823eb65e8ffb3a849b5f9881dabd6af9909c0d43e2dde59541f6127eed5d0e",
+      "manifest_sha256": "c44bec2dd360c39d1f300db7144ac3a33b090a803b886bb4cb5e4701e4e002e1",
       "spec": {
         "adapter": {
           "envs": [
@@ -1333,7 +1455,7 @@
         "relation": "pi-compatible",
         "restrictions": "",
         "runtime": {
-          "node": "24.19.0"
+          "node": "24.22.2"
         },
         "source": {
           "build": [
@@ -1358,13 +1480,13 @@
     },
     "pi-node": {
       "files": {
-        "install-package-lock.json": "65eacda789c30e1c3859a96eee2fd53cf4a18629d27dcf2aa6d7bdb3da02d719",
-        "install-package.json": "efa2ca2695c003c92febb3bca40c5de5f94d43a8aa78e1ba88420b30156d5e21",
+        "install-package-lock.json": "b5a15d21f7805cbbb35165202a1177675b675aadf7fca73a4baf24f81527dc82",
+        "install-package.json": "d7624bfaff7ffc52e677d48b005ce73f6507d1a57bfdcdaf6b4c328166c16202",
         "writer.py": "5319f83e14904789e6c0821d3925cb3ba601ce62e36a26730665d417b0c23bb6"
       },
       "held": null,
       "licence": "MIT",
-      "manifest_sha256": "17662e8cd8bd784c3f3dd8a8b4e0864387babb4075d66aa52a60b3b02ba56457",
+      "manifest_sha256": "94d05ac96e36fd1b938f118b068bb1d9091bc7747679b8413893ef6c773ba063",
       "spec": {
         "capabilities": {
           "exact_requests": true,
@@ -1389,7 +1511,7 @@
         "homepage": "https://github.com/earendil-works/pi",
         "label": "Pi on Node",
         "licence": "MIT",
-        "licence_url": "https://github.com/earendil-works/pi/blob/v1.3.0/LICENSE",
+        "licence_url": "https://github.com/earendil-works/pi/blob/v1.7.0/LICENSE",
         "modes": {
           "print": [
             "--provider",
@@ -1459,17 +1581,17 @@
         "notes": "The reference arm: every ratio in a report is relative to it. Installed from the install pair Pi publishes with its release (SHA256SUMS lists both files), npm ci --ignore-scripts, on the pinned Node. Pi turns on Node's compile cache (module.enableCompileCache()), which is kept in the temporary directory by default. Each sample gets a new temporary directory, so the cache would be cold in every sample. NODE_COMPILE_CACHE puts it in the arm's own install directory instead: the warm-up round fills it and the measured rounds start warm, as a person's second start does. Each A/A copy has its own install directory, so its own cache.",
         "npm": {
           "bin": "node_modules/.bin/pi",
-          "checksums": "https://github.com/earendil-works/pi/releases/download/v1.3.0/SHA256SUMS",
-          "integrity": "sha512-V/WoCjA2hQSe3QLWIUB24cTRdtEdeLiIzkDqU5RMXV6VWuD+KGZnzVBMhglwdnQTySkehZsjt8a3g6Jd2g4nnw==",
+          "checksums": "https://github.com/earendil-works/pi/releases/download/v1.7.0/SHA256SUMS",
+          "integrity": "sha512-opRelA1oqV/o+cByICMYU87oiHuICeCkghHMqsZsDwDz9F6qo8HFhoH4J/wZkr6tBeFor7ryOSwEmpZsusYrbA==",
           "package": "@earendil-works/pi-coding-agent",
           "package_json": "install-package.json",
           "package_json_published": "pi-coding-agent-install-package.json",
-          "package_json_sha256": "efa2ca2695c003c92febb3bca40c5de5f94d43a8aa78e1ba88420b30156d5e21",
+          "package_json_sha256": "d7624bfaff7ffc52e677d48b005ce73f6507d1a57bfdcdaf6b4c328166c16202",
           "package_lock": "install-package-lock.json",
           "package_lock_published": "pi-coding-agent-install-package-lock.json",
-          "package_lock_sha256": "65eacda789c30e1c3859a96eee2fd53cf4a18629d27dcf2aa6d7bdb3da02d719",
+          "package_lock_sha256": "b5a15d21f7805cbbb35165202a1177675b675aadf7fca73a4baf24f81527dc82",
           "runtime": "node",
-          "version": "1.3.0"
+          "version": "1.7.0"
         },
         "relation": "pi-reference",
         "renderer": {
@@ -1486,9 +1608,9 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "1.3.0"
+        "version": "1.7.0"
       },
-      "version": "1.3.0"
+      "version": "1.7.0"
     },
     "pibolt": {
       "files": {
@@ -1496,20 +1618,20 @@
       },
       "held": null,
       "licence": "MIT",
-      "manifest_sha256": "db1434d8b8ede5b781e9b6cbb7f166bf33c5f8ec6592d3f11e8ebfd3b0047227",
+      "manifest_sha256": "f59deaf6059e5a7cf2fa3d7d22fa620ff1f9f29974531a0332a14c00528a6119",
       "spec": {
         "artifact": {
           "darwin-arm64": {
-            "checksums": "https://github.com/opensec-git/Pi-Bolt/releases/download/bolt-v0.9.3/SHA256SUMS",
+            "checksums": "https://github.com/opensec-git/Pi-Bolt/releases/download/bolt-v1.4.0/SHA256SUMS",
             "exe": "pi-bolt-darwin-arm64/pi",
-            "sha256": "a9f12db8785f76a4690049035643f47580c25ab1aef8c80f57762f2f96a4b945",
-            "url": "https://github.com/opensec-git/Pi-Bolt/releases/download/bolt-v0.9.3/pi-bolt-darwin-arm64.tar.gz"
+            "sha256": "b2853c9f8590c63475fb89628a4808fa0a59545b4fba601257502024e5e3ae0a",
+            "url": "https://github.com/opensec-git/Pi-Bolt/releases/download/bolt-v1.4.0/pi-bolt-darwin-arm64.tar.gz"
           },
           "linux-x64": {
-            "checksums": "https://github.com/opensec-git/Pi-Bolt/releases/download/bolt-v0.9.3/SHA256SUMS",
+            "checksums": "https://github.com/opensec-git/Pi-Bolt/releases/download/bolt-v1.4.0/SHA256SUMS",
             "exe": "pi-bolt-linux-x64/pi",
-            "sha256": "333f44ab2a1f602dbeb36228927bcafabd3e132da32be1d6a7deb54bd09e90ce",
-            "url": "https://github.com/opensec-git/Pi-Bolt/releases/download/bolt-v0.9.3/pi-bolt-linux-x64.tar.gz"
+            "sha256": "59caff79178f050200ffdce3699756253f5ae96dabf3a007ebe486198c8867cc",
+            "url": "https://github.com/opensec-git/Pi-Bolt/releases/download/bolt-v1.4.0/pi-bolt-linux-x64.tar.gz"
           }
         },
         "capabilities": {
@@ -1543,7 +1665,7 @@
         "homepage": "https://github.com/opensec-git/Pi-Bolt",
         "label": "Pi-Bolt",
         "licence": "MIT",
-        "licence_url": "https://github.com/opensec-git/Pi-Bolt/blob/bolt-v0.9.3/LICENSE",
+        "licence_url": "https://github.com/opensec-git/Pi-Bolt/blob/bolt-v1.4.0/LICENSE",
         "modes": {
           "print": [
             "--provider",
@@ -1626,9 +1748,9 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "0.9.3"
+        "version": "1.4.0"
       },
-      "version": "0.9.3"
+      "version": "1.4.0"
     },
     "pig-0.4.1": {
       "files": {
@@ -1636,7 +1758,7 @@
       },
       "held": null,
       "licence": "MIT",
-      "manifest_sha256": "a51378256ee5fdb0af8f190268b7b5e3f6c0d19da03d90b607eaa70efd58a161",
+      "manifest_sha256": "9ef81419e71a7353e6300aba04d465e0b682b33aa0bcbd73fa5c00b1635caa39",
       "spec": {
         "artifact": {
           "darwin-arm64": {
@@ -1762,7 +1884,7 @@
         },
         "restrictions": "",
         "runtime": {
-          "node": "24.19.0"
+          "node": "24.22.2"
         },
         "state": {
           "dirs": [
@@ -1973,7 +2095,7 @@
         },
         "restrictions": "",
         "runtime": {
-          "node": "24.19.0"
+          "node": "24.22.2"
         },
         "state": {
           "dirs": [
@@ -1985,12 +2107,12 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "0.5.0+1.3.0",
+        "version": "0.9.0+1.7.0",
         "version_check": {
-          "contains": "0.5.0"
+          "contains": "1.7.0"
         }
       },
-      "version": "0.5.0+1.3.0"
+      "version": "0.9.0+1.7.0"
     },
     "pig-go-isolated": {
       "files": {
@@ -1998,7 +2120,7 @@
       },
       "held": null,
       "licence": "MIT",
-      "manifest_sha256": "e09b020d69714b763ac0c5559d2bb49410dcde483c56bc0b1d6dacb2fcf93a4a",
+      "manifest_sha256": "62106c53927125027f23e08ac8dc2d25877f10554a02566fd0ad72c5e593fa59",
       "spec": {
         "capabilities": {
           "exact_requests": true,
@@ -2112,8 +2234,8 @@
         },
         "restrictions": "",
         "runtime": {
-          "go": "1.27.2",
-          "node": "24.19.0"
+          "go": "1.27.4",
+          "node": "24.22.2"
         },
         "state": {
           "dirs": [
@@ -2125,12 +2247,12 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "0.5.0+1.3.0",
+        "version": "0.9.0+1.7.0",
         "version_check": {
-          "contains": "0.5.0"
+          "contains": "1.7.0"
         }
       },
-      "version": "0.5.0+1.3.0"
+      "version": "0.9.0+1.7.0"
     },
     "pig-go-packed": {
       "files": {
@@ -2138,7 +2260,7 @@
       },
       "held": null,
       "licence": "MIT",
-      "manifest_sha256": "259db4d049310152a86a3108c4c1319a56b9500e19360212488bea84253a127f",
+      "manifest_sha256": "ed750935f5bfb62078c571782ae8b5f5972245e4875a10ba0d20fb7cbc3a53f4",
       "spec": {
         "capabilities": {
           "exact_requests": true,
@@ -2252,8 +2374,8 @@
         },
         "restrictions": "",
         "runtime": {
-          "go": "1.27.2",
-          "node": "24.19.0"
+          "go": "1.27.4",
+          "node": "24.22.2"
         },
         "state": {
           "dirs": [
@@ -2265,12 +2387,12 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "0.5.0+1.3.0",
+        "version": "0.9.0+1.7.0",
         "version_check": {
-          "contains": "0.5.0"
+          "contains": "1.7.0"
         }
       },
-      "version": "0.5.0+1.3.0"
+      "version": "0.9.0+1.7.0"
     },
     "pig-standard": {
       "files": {
@@ -2384,7 +2506,7 @@
         },
         "restrictions": "",
         "runtime": {
-          "node": "24.19.0"
+          "node": "24.22.2"
         },
         "state": {
           "dirs": [
@@ -2396,12 +2518,12 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "0.5.0+1.3.0",
+        "version": "0.9.0+1.7.0",
         "version_check": {
-          "contains": "0.5.0"
+          "contains": "1.7.0"
         }
       },
-      "version": "0.5.0+1.3.0"
+      "version": "0.9.0+1.7.0"
     },
     "pig-strip-min": {
       "files": {
@@ -2515,7 +2637,7 @@
         },
         "restrictions": "",
         "runtime": {
-          "node": "24.19.0"
+          "node": "24.22.2"
         },
         "state": {
           "dirs": [
@@ -2527,12 +2649,12 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "0.5.0+1.3.0",
+        "version": "0.9.0+1.7.0",
         "version_check": {
-          "contains": "0.5.0"
+          "contains": "1.7.0"
         }
       },
-      "version": "0.5.0+1.3.0"
+      "version": "0.9.0+1.7.0"
     },
     "pig-tip": {
       "files": {
@@ -2540,14 +2662,14 @@
       },
       "held": null,
       "licence": "MIT",
-      "manifest_sha256": "d0032cdda0e713436aa3f6930bb5cac18491bdd91011ffa362100c5bd6b4526f",
+      "manifest_sha256": "2673efdc19577b7e1470dbc816f8c32cff643b07bffdd2f9ef998a19d8fa3022",
       "spec": {
         "capabilities": {
           "exact_requests": true,
           "pi_extensions": "sidecar",
           "pi_session_format": true
         },
-        "caveat": "This PiG build (the 0.5.0 release) tracks Pi 1.3.0 (its UpstreamVersion), the same Pi version as the reference arm pi-node.",
+        "caveat": "This PiG build (the 0.9.0 release) tracks Pi 1.7.0 (its UpstreamVersion), the same Pi version as the reference arm pi-node.",
         "endpoint": {
           "apis": [
             "openai-completions",
@@ -2565,7 +2687,7 @@
           "PI_TELEMETRY": "0"
         },
         "homepage": "https://github.com/MichaelKinsy/PiG",
-        "label": "PiG 0.5.0",
+        "label": "PiG 0.9.0",
         "licence": "MIT",
         "licence_url": "https://github.com/MichaelKinsy/PiG/blob/main/LICENSE",
         "modes": {
@@ -2642,7 +2764,7 @@
         },
         "restrictions": "",
         "runtime": {
-          "node": "24.19.0"
+          "node": "24.22.2"
         },
         "source": {
           "build": [
@@ -2651,12 +2773,12 @@
             "-buildvcs=false",
             "-trimpath",
             "-ldflags",
-            "-s -w -X github.com/MichaelKinsy/PiG/coding/cli.Build=26eaad58e3ec09e25adf74000f79bcd83123aa8c -X github.com/MichaelKinsy/PiG/internal/codingagent.DefaultUpdateURL=https://github.com/MichaelKinsy/PiG/releases/latest/download/update.json -X github.com/MichaelKinsy/PiG/internal/codingagent.DefaultUpdateTrustRoot=LS0tLS1CRUdJTiBQVUJMSUMgS0VZLS0tLS0KTUNvd0JRWURLMlZ3QXlFQVFBdUtJTHRmc0FpbWdabnRpZ2UydzRGRy9QeDFQeU5HampHYXlEalREM0k9Ci0tLS0tRU5EIFBVQkxJQyBLRVktLS0tLQo= -X github.com/MichaelKinsy/PiG/coding/pigletbuild.releaseSourceVersion=v0.5.0",
+            "-s -w -X github.com/MichaelKinsy/PiG/coding/cli.Build=3a5a35ae8ae17f89288fbcc2fc5ed3397357e7ee -X github.com/MichaelKinsy/PiG/internal/codingagent.DefaultUpdateURL=https://github.com/MichaelKinsy/PiG/releases/latest/download/update.json -X github.com/MichaelKinsy/PiG/internal/codingagent.DefaultUpdateTrustRoot=LS0tLS1CRUdJTiBQVUJMSUMgS0VZLS0tLS0KTUNvd0JRWURLMlZ3QXlFQVFBdUtJTHRmc0FpbWdabnRpZ2UydzRGRy9QeDFQeU5HampHYXlEalREM0k9Ci0tLS0tRU5EIFBVQkxJQyBLRVktLS0tLQo= -X github.com/MichaelKinsy/PiG/coding/pigletbuild.releaseSourceVersion=v0.9.0",
             "-o",
             "{out}",
             "{package}"
           ],
-          "commit": "26eaad58e3ec09e25adf74000f79bcd83123aa8c",
+          "commit": "3a5a35ae8ae17f89288fbcc2fc5ed3397357e7ee",
           "env": {
             "CGO_ENABLED": "0",
             "GOFLAGS": "",
@@ -2665,7 +2787,7 @@
           "package": "./cmd/pig",
           "repo_env": "BUFFON_SOURCE_REPO_PIG_TIP",
           "toolchain": "go",
-          "tree": "8b867e1919867ebfc99e50c7a630f27f0ce9be30"
+          "tree": "2dc59fff8e608e27d24a4d4e8541e99911a5aaaf"
         },
         "state": {
           "dirs": [
@@ -2678,12 +2800,12 @@
           ]
         },
         "trust": "source",
-        "version": "0.5.0+1.3.0",
+        "version": "0.9.0+1.7.0",
         "version_check": {
-          "contains": "0.5.0"
+          "contains": "1.7.0"
         }
       },
-      "version": "0.5.0+1.3.0"
+      "version": "0.9.0+1.7.0"
     },
     "pig-ts-aot": {
       "files": {
@@ -2804,7 +2926,7 @@
         },
         "restrictions": "",
         "runtime": {
-          "node": "24.19.0"
+          "node": "24.22.2"
         },
         "state": {
           "dirs": [
@@ -2816,12 +2938,12 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "0.5.0+1.3.0",
+        "version": "0.9.0+1.7.0",
         "version_check": {
-          "contains": "0.5.0"
+          "contains": "1.7.0"
         }
       },
-      "version": "0.5.0+1.3.0"
+      "version": "0.9.0+1.7.0"
     },
     "pig-ts-bun": {
       "files": {
@@ -2942,7 +3064,7 @@
         },
         "restrictions": "",
         "runtime": {
-          "node": "24.19.0"
+          "node": "24.22.2"
         },
         "state": {
           "dirs": [
@@ -2954,12 +3076,12 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "0.5.0+1.3.0",
+        "version": "0.9.0+1.7.0",
         "version_check": {
-          "contains": "0.5.0"
+          "contains": "1.7.0"
         }
       },
-      "version": "0.5.0+1.3.0"
+      "version": "0.9.0+1.7.0"
     },
     "pig-ts-node": {
       "files": {
@@ -3078,7 +3200,7 @@
         },
         "restrictions": "",
         "runtime": {
-          "node": "24.19.0"
+          "node": "24.22.2"
         },
         "state": {
           "dirs": [
@@ -3090,12 +3212,12 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "0.5.0+1.3.0",
+        "version": "0.9.0+1.7.0",
         "version_check": {
-          "contains": "0.5.0"
+          "contains": "1.7.0"
         }
       },
-      "version": "0.5.0+1.3.0"
+      "version": "0.9.0+1.7.0"
     },
     "pig-ts-node-isolated-diag": {
       "files": {
@@ -3215,7 +3337,7 @@
         },
         "restrictions": "",
         "runtime": {
-          "node": "24.19.0"
+          "node": "24.22.2"
         },
         "state": {
           "dirs": [
@@ -3227,12 +3349,12 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "0.5.0+1.3.0",
+        "version": "0.9.0+1.7.0",
         "version_check": {
-          "contains": "0.5.0"
+          "contains": "1.7.0"
         }
       },
-      "version": "0.5.0+1.3.0"
+      "version": "0.9.0+1.7.0"
     },
     "piglet-bench-ext10": {
       "files": {
@@ -3362,7 +3484,7 @@
         },
         "restrictions": "",
         "runtime": {
-          "node": "24.19.0"
+          "node": "24.22.2"
         },
         "state": {
           "dirs": [
@@ -3374,12 +3496,12 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "0.5.0+1.3.0",
+        "version": "0.9.0+1.7.0",
         "version_check": {
-          "contains": "0.5.0"
+          "contains": "1.7.0"
         }
       },
-      "version": "0.5.0+1.3.0"
+      "version": "0.9.0+1.7.0"
     },
     "piglet-bench-ext10-aot": {
       "files": {},
@@ -3563,7 +3685,7 @@
         },
         "restrictions": "",
         "runtime": {
-          "node": "24.19.0"
+          "node": "24.22.2"
         },
         "state": {
           "dirs": [
@@ -3575,12 +3697,12 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "0.5.0+1.3.0",
+        "version": "0.9.0+1.7.0",
         "version_check": {
-          "contains": "0.5.0"
+          "contains": "1.7.0"
         }
       },
-      "version": "0.5.0+1.3.0"
+      "version": "0.9.0+1.7.0"
     },
     "piglet-combined": {
       "files": {},
@@ -3782,14 +3904,14 @@
       },
       "held": null,
       "licence": "MIT",
-      "manifest_sha256": "2ed08713cf4168ead42831b40ce7dd9aceaac9c14aa3852edfb3d11f012a64ee",
+      "manifest_sha256": "43e6cb5828ab764b63896f47234d8a1f705aec919c97087fbb4482134a1d935e",
       "spec": {
         "artifact": {
           "linux-x64": {
-            "checksums": "https://github.com/bigfish1913/pi-rust/releases/download/v0.3.19/rpi-v0.3.19-x86_64-unknown-linux-gnu.tar.gz.sha256",
+            "checksums": "https://github.com/bigfish1913/pi-rust/releases/download/v0.34.0/rpi-v0.34.0-x86_64-unknown-linux-gnu.tar.gz.sha256",
             "exe": "rpi",
-            "sha256": "c48ef652be3093a28f06076e5a21f2746e155959a181aadd2d17dbdb819991bd",
-            "url": "https://github.com/bigfish1913/pi-rust/releases/download/v0.3.19/rpi-v0.3.19-x86_64-unknown-linux-gnu.tar.gz"
+            "sha256": "d981d2c2cda2e92547b473368a0cd86e8536aebfe5b9b545175003953f03f022",
+            "url": "https://github.com/bigfish1913/pi-rust/releases/download/v0.34.0/rpi-v0.34.0-x86_64-unknown-linux-gnu.tar.gz"
           }
         },
         "capabilities": {
@@ -3896,9 +4018,9 @@
             "$XDG_STATE_HOME"
           ]
         },
-        "version": "0.3.19"
+        "version": "0.34.0"
       },
-      "version": "0.3.19"
+      "version": "0.34.0"
     },
     "sky-valley-pi": {
       "files": {
@@ -4010,55 +4132,55 @@
       "artifact": {
         "darwin-arm64": {
           "root": "go",
-          "sha256": "76812b213b1b2302c978d28fa52fa92d541704b9e7d9d5db8002c50e4018c4c5",
-          "url": "https://go.dev/dl/go1.27.2.darwin-arm64.tar.gz"
+          "sha256": "91a44a2b8a716600ad94a4f143e156116620db8828086a6e3602291be9bd0bb4",
+          "url": "https://go.dev/dl/go1.27.4.darwin-arm64.tar.gz"
         },
         "darwin-x64": {
           "root": "go",
-          "sha256": "587b59182488b23aa6e5fc25110405a3e0e5b38ed2f5b2f46ed13c32aee356fe",
-          "url": "https://go.dev/dl/go1.27.2.darwin-amd64.tar.gz"
+          "sha256": "2b799377704ef12db39bd254995d5c348c9cc8d86562ca817724390e56c38f43",
+          "url": "https://go.dev/dl/go1.27.4.darwin-amd64.tar.gz"
         },
         "linux-arm64": {
           "root": "go",
-          "sha256": "94f3e30b8e374bc285e7dadc11e0865726b9bc6e85b841ccceaabc0214c6b7c8",
-          "url": "https://go.dev/dl/go1.27.2.linux-arm64.tar.gz"
+          "sha256": "3392582988a273a87ab5043ee1b2c9c17a2c3c00580bf9326c47a2e0aaaeac92",
+          "url": "https://go.dev/dl/go1.27.4.linux-arm64.tar.gz"
         },
         "linux-x64": {
           "root": "go",
-          "sha256": "ecbadb99091a3f46e31f5f934b068b1864eafa7995211b39eaddf76996045fe5",
-          "url": "https://go.dev/dl/go1.27.2.linux-amd64.tar.gz"
+          "sha256": "7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840",
+          "url": "https://go.dev/dl/go1.27.4.linux-amd64.tar.gz"
         }
       },
       "bin": "bin",
       "checksums": "https://go.dev/dl/?mode=json&include=all",
-      "version": "1.27.2"
+      "version": "1.27.4"
     },
     "node": {
       "artifact": {
         "darwin-arm64": {
-          "root": "node-v24.19.0-darwin-arm64",
-          "sha256": "3f1cf157479c1480352083105e13faf9d008ede98e7e157746b6df940d197b94",
-          "url": "https://nodejs.org/dist/v24.19.0/node-v24.19.0-darwin-arm64.tar.xz"
+          "root": "node-v24.22.2-darwin-arm64",
+          "sha256": "1f5ac075be50bed4780ea3be19a007fda95ea4d527d28d76d0b91de47d915115",
+          "url": "https://nodejs.org/dist/v24.22.2/node-v24.22.2-darwin-arm64.tar.xz"
         },
         "darwin-x64": {
-          "root": "node-v24.19.0-darwin-x64",
-          "sha256": "d35e95230f46f6f0751df497c56622c6735e05d5e1fb1630996a005b9d328fe4",
-          "url": "https://nodejs.org/dist/v24.19.0/node-v24.19.0-darwin-x64.tar.xz"
+          "root": "node-v24.22.2-darwin-x64",
+          "sha256": "6965578fd823e72c1b5387f5ab84cb25368f886e02eb8779e6f0fce6b91c27b7",
+          "url": "https://nodejs.org/dist/v24.22.2/node-v24.22.2-darwin-x64.tar.xz"
         },
         "linux-arm64": {
-          "root": "node-v24.19.0-linux-arm64",
-          "sha256": "01443c1e1a29e531ccad5a46fefa6df490d2189c49f7955904aecdbb0fe86fdc",
-          "url": "https://nodejs.org/dist/v24.19.0/node-v24.19.0-linux-arm64.tar.xz"
+          "root": "node-v24.22.2-linux-arm64",
+          "sha256": "eb187837a2230d4047161ac0be008584e16b46f726e9c9490ee35dc6b17d9ba8",
+          "url": "https://nodejs.org/dist/v24.22.2/node-v24.22.2-linux-arm64.tar.xz"
         },
         "linux-x64": {
-          "root": "node-v24.19.0-linux-x64",
-          "sha256": "14b342e71204f811bde6153be8e04b62aef63c236fef92b55f9c83154b409647",
-          "url": "https://nodejs.org/dist/v24.19.0/node-v24.19.0-linux-x64.tar.xz"
+          "root": "node-v24.22.2-linux-x64",
+          "sha256": "48cc0e21e048790e54c0cf5749c2725005313d652651c40b7a21feb9697aaf75",
+          "url": "https://nodejs.org/dist/v24.22.2/node-v24.22.2-linux-x64.tar.xz"
         }
       },
       "bin": "bin",
-      "checksums": "https://nodejs.org/dist/v24.19.0/SHASUMS256.txt",
-      "version": "24.19.0"
+      "checksums": "https://nodejs.org/dist/v24.22.2/SHASUMS256.txt",
+      "version": "24.22.2"
     }
   }
 }

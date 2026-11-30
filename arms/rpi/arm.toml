@@ -5,13 +5,13 @@ relation = "pi-port"
 licence = "MIT"
 licence_url = "https://github.com/bigfish1913/pi-rust/blob/main/LICENSE"
 restrictions = ""
-version = "0.3.19"
+version = "0.34.0"
 notes = "Rust port of Pi, release binary built by its author. It reads Pi's models.json (RPI_CODING_AGENT_DIR). Its RPC dialect differs: `prompt` takes `content` and get_state answers with the request id only, and it compacts its context (a tool-less summarisation request) without emitting Pi's compaction_end RPC event, so Buffon counts compactions at the mock. Pinned at 0.3.19 (published 2026-10-10, linux-x64 digest verified against the release's .sha256): this is younger than the 7-day minimum release age the arms notes recommend, kept because the RPC dialect and the --tui-mode flag were verified at this version; the author ships almost daily (0.3.21 on 2026-10-11) and older pins (0.3.9) lack those. Only linux-x64 is pinned here."
 
 [artifact.linux-x64]
-url = "https://github.com/bigfish1913/pi-rust/releases/download/v0.3.19/rpi-v0.3.19-x86_64-unknown-linux-gnu.tar.gz"
-sha256 = "c48ef652be3093a28f06076e5a21f2746e155959a181aadd2d17dbdb819991bd"
-checksums = "https://github.com/bigfish1913/pi-rust/releases/download/v0.3.19/rpi-v0.3.19-x86_64-unknown-linux-gnu.tar.gz.sha256"
+url = "https://github.com/bigfish1913/pi-rust/releases/download/v0.34.0/rpi-v0.34.0-x86_64-unknown-linux-gnu.tar.gz"
+sha256 = "d981d2c2cda2e92547b473368a0cd86e8536aebfe5b9b545175003953f03f022"
+checksums = "https://github.com/bigfish1913/pi-rust/releases/download/v0.34.0/rpi-v0.34.0-x86_64-unknown-linux-gnu.tar.gz.sha256"
 exe = "rpi"
 
 [endpoint]
